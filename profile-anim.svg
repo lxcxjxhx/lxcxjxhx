@@ -215,7 +215,7 @@
         <text id="stat-stars" x="567" y="92" text-anchor="middle" font-family="'Courier New',monospace" font-size="30" font-weight="bold" fill="url(#numGreen)" filter="url(#glow)">67</text>
         <text x="567" y="110" text-anchor="middle" font-family="system-ui,sans-serif" font-size="9" fill="#8A8781">total stars</text>
 
-        <text id="stat-followers" x="750" y="92" text-anchor="middle" font-family="'Courier New',monospace" font-size="30" font-weight="bold" fill="url(#numGold)" filter="url(#glow)">48</text>
+        <text id="stat-followers" x="750" y="92" text-anchor="middle" font-family="'Courier New',monospace" font-size="30" font-weight="bold" fill="url(#numGold)" filter="url(#glow)">47</text>
         <text x="750" y="110" text-anchor="middle" font-family="system-ui,sans-serif" font-size="9" fill="#8A8781">followers</text>
 
         <!-- 迷你趋势条（静态比例示意，Actions 可注入 width） -->
